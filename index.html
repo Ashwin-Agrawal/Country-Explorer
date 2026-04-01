@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Country Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>🌍 Country Explorer</h1>
+
+    <section class="controls">
+      <input type="text" id="searchInput" placeholder="Search country...">
+
+      <select id="regionFilter">
+        <option value="all">All</option>
+        <option value="africa">Africa</option>
+        <option value="asia">Asia</option>
+        <option value="europe">Europe</option>
+        <option value="americas">Americas</option>
+        <option value="oceania">Oceania</option>
+      </select>
+
+      <select id="sortOption">
+        <option value="default">Sort</option>
+        <option value="name">Name</option>
+        <option value="population">Population</option>
+      </select>
+    </section>
+
+    <p id="status"></p>
+
+    <div id="countriesContainer"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
